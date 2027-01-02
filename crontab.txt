@@ -1,0 +1,2 @@
+30 2 * * * /home/moonh/csc4726-final-2212361/backup.sh sales361
+30 2 * * * /home/moonh/csc4726-final-2212361/backup.sh hr361
