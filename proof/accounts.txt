@@ -1,0 +1,7 @@
+uid=1016(ali361) gid=1024(ali361) groups=1024(ali361),1022(sales361)
+uid=1017(sara361) gid=1025(sara361) groups=1025(sara361),1022(sales361)
+uid=1018(omar361) gid=1026(omar361) groups=1026(omar361),1023(hr361)
+uid=1019(zara361) gid=1027(zara361) groups=1027(zara361),1023(hr361)
+drwx------ 2 root root     4096 Jan  2 15:14 /srv/backups
+drwxrws--- 2 root hr361    4096 Jan  2 15:14 /srv/hr361
+drwxrws--- 2 root sales361 4096 Jan  2 15:14 /srv/sales361
